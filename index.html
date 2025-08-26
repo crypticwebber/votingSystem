@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VotingSystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="center">
+        <div class="vote">
+        <h1>Voting System</h1>
+        <label for="age">Enter your age to proceed</label><br>
+        <input type="number" name="age" id="input" placeholder="Enter your age" class="input"><br>
+        <button class="submitBtn" id="submitBtn">Submit</button>
+        <p id="check"></p>
+        <div class="hidden" id="CTN">
+            <button class="submitBtn" id="ctn"><a href="pvc.html">Continue</a></button>
+        </div>
+
+
+        <div class="hidden" id="PVC">
+            <p>Do you have your PVC?</p>
+            <button class="submitBtn">Yes</button>
+            <button class="submitBtn">No</button>
+        </div>
+    </div>
+    </div>
+
+    <script src="src/script.js"></script>
+</body>
+
+</html>
